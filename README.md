@@ -1,3 +1,4 @@
+[![Actions Status](https://github.com/karupanerura/Server-Engine/actions/workflows/test.yml/badge.svg)](https://github.com/karupanerura/Server-Engine/actions)
 # NAME
 
 Server::Engine - prefork server framework. (inspired by serverengine from rubygems)
